@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.main{
+    height: 1100px;
+    width: 100%;
+    background-color: #f1f2f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    border-radius: 10px;
+}
+.logs{
+    position: absolute;
+    top:85px;
+    font-size:53px;
+    color:#0866fd;
+    font-weight: 800;
+}
+.login_box{
+    height:49%;
+    width:33%;
+    background-color:#ffffff;
+    top:180px;
+    border-radius:40px;
+    position: absolute;
+    box-shadow: 12px 12px 25px 5px gray;
+    /* border-radius:50%; */
+}
+.logbox{
+    /* position: absolute; */
+    height:16%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#313a46;
+    font-size: xx-large;
+    border-top-left-radius:20px ;
+    border-top-right-radius: 20px;
+}
+.details{
+    /* position: absolute; */
+    height:17%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inpu_t1{
+     height:60px;
+     width:90%;
+     border-radius: 10px;
+     outline:none;
+     border:1px solid #e7e7e8;
+     display: flex;
+     font-size: larger;
+     text-align:start;
+    }
+.password{
+    height:17%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inpu_t2{
+    height:60px;
+    width:90%;
+    border-radius: 10px;
+    border:1px solid #e7e7e8;
+    outline: none;
+    font-size: larger;
+}
+.btn1{
+    height:17%;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn1:hover{
+    cursor: pointer;
+}
+.size{
+    height:80%;
+    width:90%;
+    border-radius: 10px;
+    border:none;
+    outline: none;
+    background-color: #1878f3;
+    color:white;
+    font-size: xx-large;
+}
+.size:hover{
+    cursor: pointer;
+}
+.acc{
+    height:7%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1878f3;
+}
+.acc:hover{
+    cursor: pointer;
+}
+.or_sec{
+    height:7%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.one{
+     height:100%;
+     width: 42.5%;
+     background-color:#ffffff;
+     display: flex;
+     justify-content: end;
+     color:rgb(191, 189, 189);
+}
+.three{
+    height:100%;
+    width: 42.5%;
+    background-color:#ffffff;
+    color:rgb(173, 170, 170);
+}
+.two{
+    height: 100%;
+    width:15%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:gray;
+    margin-bottom: 10px;
+}
+.creation{
+    height:16%;
+    width:100%;
+    background-color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.creation:hover{
+    cursor: pointer;
+}
+.size2{
+    height:70%;
+    width:55%;
+    border-radius: 10px;
+    border:none;
+    outline: none;
+    margin-bottom:20px;
+    background-color: #42b72a;
+    font-size: x-large;
+    font-weight: 550;
+    color:#ffffff;
+}
+.size2:hover{
+       cursor: pointer;
+}
+footer{
+   
+    background-color: #fff;
+}
+.footer-langs {
+    height: 200px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+footer ol {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    padding: 8px 0;
+    /* font-size: 140px; */
+    margin-left: 3vh;
+}
+
+footer ol:first-child {
+    border-bottom: 1px solid #dddfe2;
+}
+
+footer ol:first-child li:last-child button {
+    background-color: #f5f6f7;
+    border: 1px solid #ccd0d5;
+    outline: none;
+    color: #4b4f56;
+    padding: 0 8px;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+footer ol li {
+    padding-right: 20px;
+    font-size: 17px;
+    color: #8a8d91;
+}
+
+footer ol li a {
+    text-decoration: none;
+    color: #8a8d91;
+}
+
+footer ol li a:hover {
+    text-decoration: underline;
+}
+
+footer small {
+    font-size: 17px;
+    color: #8a8d91;
+    margin-left: 3vh;
+}
+
+ @media(max-width:950px){ 
+    .container{
+        flex-direction: column;
+    }
+    
+    .left{
+        width: 400px;
+        align-content: center;
+        align-items: center;
+    }
+    
+    .left p{
+        height: 75px;
+    }
+ }
